@@ -1,0 +1,1 @@
+import{$t as e,Xt as t,Yt as n,Zt as r,en as i}from"./index-C7Ze2f1u.js";var a=i(e(),1),o=r(),s=`r95_taf7or0 r95_22fi81`,c=i(t(),1),l=(0,a.forwardRef)((e,t)=>(0,o.jsx)(n,{...e,ref:t,className:(0,c.default)(s,e.className),as:`input`}));export{s as n,l as t};
