@@ -1,1 +1,0 @@
-import{$t as e,en as t}from"./index-ctnOjvnb.js";var n=t(e(),1);function r(e=6e4){let[t,r]=(0,n.useState)(()=>Date.now());return(0,n.useEffect)(()=>{let t=setInterval(()=>r(Date.now()),e);return()=>clearInterval(t)},[e]),t}export{r as t};
