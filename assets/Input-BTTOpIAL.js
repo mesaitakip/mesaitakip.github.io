@@ -1,0 +1,1 @@
+import{Nt as e,an as t,sn as n}from"./index-CohRPKKQ.js";import{r,t as i}from"./Frame-D8Yy0f0g.js";var a=n(t(),1),o=e(),s=`r95_taf7or0 r95_22fi81`,c=n(r(),1),l=(0,a.forwardRef)((e,t)=>(0,o.jsx)(i,{...e,ref:t,className:(0,c.default)(s,e.className),as:`input`}));export{s as n,l as t};
