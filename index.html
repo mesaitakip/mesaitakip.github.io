@@ -2,7 +2,7 @@
 <html lang="tr">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MmmmxngdVgKMoYZ9cEA8IoANsfXkvFTdi3N/lz32AmQ=' 'sha256-zUYElOuUfW2D5fdV+zOzKB7K5bnj4Dnsg9+P8W2Oe08=' 'sha256-Ls1Z2s9glgRIAauEzgN4ajP/jG3AwhB0L31/gTUC2m8=' 'sha256-gCHNuHmrsgzP3oR13V5UcftiqcdmskWdaoEbad2/1/A=' https://www.googletagmanager.com; style-src 'self' 'sha256-tQ/S2hyFo140725gEVUPNeL0HKljLFykE03TkfDdtQI='; img-src 'self' data: blob: https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://stats.g.doubleclick.net; font-src 'self' data:; connect-src 'self' https://www.googleapis.com https://oauth2.googleapis.com https://mesaitakip.github.io https://api.github.com https://mesaitakip-oauth.kndmrefe.workers.dev https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://stats.g.doubleclick.net ipc: http://ipc.localhost; frame-src 'self' https://www.googletagmanager.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MmmmxngdVgKMoYZ9cEA8IoANsfXkvFTdi3N/lz32AmQ=' 'sha256-gCHNuHmrsgzP3oR13V5UcftiqcdmskWdaoEbad2/1/A=' https://www.googletagmanager.com; style-src 'self' 'sha256-tQ/S2hyFo140725gEVUPNeL0HKljLFykE03TkfDdtQI='; img-src 'self' data: blob: https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://stats.g.doubleclick.net; font-src 'self' data:; connect-src 'self' https://www.googleapis.com https://oauth2.googleapis.com https://mesaitakip.github.io https://api.github.com https://mesaitakip-oauth.kndmrefe.workers.dev https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://stats.g.doubleclick.net ipc: http://ipc.localhost; frame-src 'self' https://www.googletagmanager.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
 
     <!-- Clickjacking koruması: sayfa başka bir sitenin iframe'i içinde açılırsa gizle ve üst pencereyi bu sayfaya götür.
          (GitHub Pages HTTP başlığı eklemeye izin vermediği için frame-ancestors/X-Frame-Options kullanılamıyor.) -->
@@ -13,22 +13,9 @@
       }
     </script>
 
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-WHK8KLQS');</script>
-    <!-- End Google Tag Manager -->
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FDDVWMXF4F"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-FDDVWMXF4F');
-    </script>
+    <!-- Analitik (Google Analytics / Tag Manager) burada YÜKLENMEZ:
+         yalnızca kullanıcı Ayarlar → Sistem'de onay verirse src/utils/analyticsConsent.ts
+         betikleri dinamik olarak ekler. (Onay vermeyen kullanıcıda Google'a istek gitmez.) -->
 
     <link id="app-favicon" rel="icon" type="image/png" href="/app_icon_win11.png" />
     <link rel="manifest" href="/manifest.json" />
@@ -91,15 +78,10 @@
     </script>
 
     <style>@layer theme,base,react95,components;:root{--safe-area-inset-bottom:env(safe-area-inset-bottom,0px)}html{background-color:#f3f4f6}html.dark{background-color:#000}@supports (-webkit-touch-callout:none){.ios-fix{height:-webkit-fill-available}}.app-info-bot{width:1px;height:1px;position:absolute;top:auto;left:-10000px;overflow:hidden}</style>
-    <script type="module" crossorigin src="/assets/index-CohRPKKQ.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-LbotWh8Z.css">
+    <script type="module" crossorigin src="/assets/index-D9zrX7ZP.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-7euaUyrn.css">
   </head>
   <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WHK8KLQS"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-
     <div id="root">
       <!-- Google Botları için Uygulama Açıklaması -->
       <!-- Bu içerik React yüklendiğinde otomatik olarak temizlenecektir -->

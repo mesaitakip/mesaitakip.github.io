@@ -1,0 +1,1 @@
+import{Ht as e,_n as t}from"./index-D9zrX7ZP.js";import{n,r,t as i}from"./Frame-DR0z1DSt.js";var a=e(),o=t(r(),1),s=`r95_1bzq74l0`,c=n((e,t)=>(0,a.jsx)(i,{as:`button`,...e,className:(0,o.default)(s,e.className),ref:t}));export{s as n,c as t};
